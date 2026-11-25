@@ -53,7 +53,7 @@ pythonpath = [
     "packages/critic/src",
     ".",
 ]
-addopts = "--strict-markers"
+addopts = "--strict-markers -p aitest.pytest_plugin"
 markers = [
     "fast: bounded, deterministic production tests with no network, credentials, or heavyweight downloads",
     "slow: supported production tests that exceed the fast-suite time budget, including exhaustive sweeps, profiling, full builds, and mutation audits",
@@ -62,6 +62,8 @@ markers = [
     "research: scientific benchmark, evidence, experiment, parameter-sweep, arcade closed-world proof, negative-result provider, or unpromoted implementation test",
 ]
 
+aitest_enabled = true
+aitest_policy = "observe"
 [tool.ruff]
 line-length = 88
 

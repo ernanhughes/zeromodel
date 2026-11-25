@@ -233,3 +233,4 @@ __marimo__/
 
 # Preserve the recovered historical benchmark log.
 !docs/results/visual-address-phase-one-v1/recovered-originals/dino-full-run.log
+/.aitest

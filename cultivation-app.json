@@ -1,0 +1,109 @@
+{
+  "cac_version": "0.2.0",
+  "application": {
+    "id": "zeromodel",
+    "name": "ZeroModel",
+    "version": "0.0.0",
+    "kind": "library",
+    "category": "visual-ai-foundation",
+    "purpose": "## The foundation for Visual AI Computing",
+    "purpose_authority": "readme",
+    "owner": "ernanhughes",
+    "repository": "C:\\Projects\\zeromodel",
+    "participation_level": 1,
+    "participation_basis": "declared (source-inspected; no live observation)"
+  },
+  "capabilities": [],
+  "operations": {
+    "read_only": [],
+    "governed": []
+  },
+  "interfaces": {
+    "entrypoints": [],
+    "schemas": []
+  },
+  "health": {
+    "dimensions": {
+      "infrastructure": {
+        "status": "healthy",
+        "summary": "Repository present; source inspected; no live run.",
+        "source": "source-proven",
+        "observed_at": "2026-12-04T23:38:27.583997Z",
+        "revision": "282e921",
+        "expires_at": "2026-12-11T23:38:27.583997Z",
+        "qualification": "observed",
+        "evidence": [
+          {
+            "kind": "source",
+            "detail": "README.md"
+          }
+        ]
+      },
+      "functional": {
+        "status": "unknown",
+        "summary": "No live functional observation.",
+        "source": "declared",
+        "observed_at": null,
+        "revision": null,
+        "expires_at": null,
+        "qualification": "declared",
+        "evidence": []
+      },
+      "operational": {
+        "status": "unknown",
+        "summary": "No live operational observation.",
+        "source": "declared",
+        "observed_at": null,
+        "revision": null,
+        "expires_at": null,
+        "qualification": "declared",
+        "evidence": []
+      },
+      "quality": {
+        "status": "unknown",
+        "summary": "Quality not evaluated.",
+        "source": "declared",
+        "observed_at": null,
+        "revision": null,
+        "expires_at": null,
+        "qualification": "declared",
+        "evidence": []
+      },
+      "purpose": {
+        "status": "unknown",
+        "summary": "Purpose alignment not evaluated.",
+        "source": "declared",
+        "observed_at": null,
+        "revision": null,
+        "expires_at": null,
+        "qualification": "declared",
+        "evidence": []
+      }
+    },
+    "dependencies": [],
+    "problems": []
+  },
+  "permissions": {
+    "allowed_effects": [
+      "read_only_profile"
+    ],
+    "canonical_source_mutation": false,
+    "fail_closed": true
+  },
+  "source": {
+    "repository": "C:\\Projects\\zeromodel",
+    "revision": "282e921",
+    "branch": "main",
+    "dirty": false,
+    "dirty_files": [],
+    "observed_at": "2026-12-04T23:38:27.583997Z",
+    "observed_by": "CAC-05B adoption"
+  },
+  "conformance": {
+    "level_claim": 1,
+    "level_evidence": "declared (source-inspected; no live observation)",
+    "schema_valid": true,
+    "negative_tests": [],
+    "qualification_basis": "declared"
+  }
+}
